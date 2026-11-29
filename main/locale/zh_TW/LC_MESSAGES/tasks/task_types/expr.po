@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Poe the Poet main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-14 19:05+0000\n"
+"POT-Creation-Date: 2026-11-23 19:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -73,7 +73,8 @@ msgstr ""
 
 #: ../../../tasks/task_types/expr.rst:24
 msgid ""
-"directly access whatever arguments were passed to the task from `sys.argv`"
+"access the task's arguments from `sys.argv`, in the same form as "
+"for :doc:`script tasks <script>`"
 msgstr ""
 
 #: ../../../tasks/task_types/expr.rst:25
